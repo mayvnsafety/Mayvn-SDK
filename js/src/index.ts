@@ -1,6 +1,4 @@
-
 import { AwaitableMayvnResponse, type AwaitedAwaitableMayvnResponse, type MayvnClientInitOptions } from "./shared";
-import { UserAPIs } from "./dashboard";
 
 export const RobloxGroupReason = {
     Condo_ERP: "Condro/ERP",
@@ -75,29 +73,15 @@ class RobloxAPIs {
     }
 }
 
-class DashboardAPIs {
-    protected api_key: string;
-    protected mayvn_url: string;
-    public user: UserAPIs;
-
-    constructor ({ api_key, mayvn_url }: MayvnClientInitOptions) {
-        this.api_key = api_key;
-        this.mayvn_url = mayvn_url;
-        this.user = new UserAPIs({ api_key, mayvn_url });
-    }
-}
-
 export class MayvnClient {
     protected api_key: string;
     protected mayvn_url: string;
     public roblox: RobloxAPIs;
-    public dashboard: DashboardAPIs;
 
     constructor ({ api_key, mayvn_url }: MayvnClientInitOptions) {
         this.api_key = api_key;
         this.mayvn_url = mayvn_url;
 
         this.roblox = new RobloxAPIs({ api_key, mayvn_url });
-        this.dashboard = new DashboardAPIs({ api_key, mayvn_url });
     }
 }

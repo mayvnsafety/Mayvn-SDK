@@ -1,4 +1,4 @@
-import { AxiosError, type AxiosResponse, type AxiosRequestConfig } from "axios";
+import axios, { AxiosError, type AxiosResponse, type AxiosRequestConfig } from "axios";
 
 export interface MayvnClientInitOptions {
     api_key: string,
