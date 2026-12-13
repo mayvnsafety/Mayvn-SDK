@@ -1,7 +1,7 @@
 {
   "name": "@mayvnsafety/sdk",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "dependencies": {
-    "mayvn-sdk": "1.2.0"
+    "mayvn-sdk": "1.2.1"
   }
 }
