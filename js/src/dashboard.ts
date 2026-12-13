@@ -1,4 +1,4 @@
-import { AwaitableMayvnResponse } from ".";
+import { AwaitableMayvnResponse } from "./shared";
 import type { MayvnClientInitOptions } from "./shared";
 
 interface GetCurrentUserResponse {
